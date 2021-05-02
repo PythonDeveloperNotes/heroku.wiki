@@ -1,3 +1,7 @@
+## Steps
+1. Click Overview -> Resources -> Heroku Postgres
+2. Click Settings -> Database Credentials
+
 ## Example Only
 
 Get credentials for manual connections to this database. Please note that these credentials are not permanent. Heroku rotates credentials periodically and updates applications where this database is attached.
